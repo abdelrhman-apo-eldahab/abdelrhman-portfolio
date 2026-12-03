@@ -269,6 +269,17 @@ html,body{overflow-x:clip}
 }
 @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
 
+/* brands */
+.brands{padding-top:clamp(48px,7vw,80px)}
+.brands-title{text-align:center;font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+.logos{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.logo-tile{flex:0 1 230px;height:112px;display:grid;place-items:center;padding:12px 20px;border-radius:18px;background:#fff;border:1px solid rgba(103,232,249,.35);box-shadow:0 0 0 4px rgba(34,211,238,.05),0 18px 40px -24px rgba(0,0,0,.9);transition:transform .3s,box-shadow .3s}
+.logo-tile:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--orange),0 0 30px -6px rgba(34,211,238,.7)}
+.logo-tile img{max-height:84px;max-width:100%;width:auto;height:auto;object-fit:contain}
+@media (max-width:560px){.logos{gap:10px}.logo-tile{flex:1 1 calc(50% - 10px);height:88px;padding:10px 14px}.logo-tile:last-child{flex-basis:100%;max-width:220px}.logo-tile img{max-height:62px}}
+.c-logo{width:96px;height:64px;border-radius:14px;background:#fff;display:grid;place-items:center;padding:6px 10px;margin-bottom:14px;border:1px solid rgba(103,232,249,.35)}
+.c-logo img{max-width:100%;max-height:100%;width:auto;height:auto}
+
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s;padding:clamp(24px,4vw,44px) clamp(16px,3vw,32px);position:relative}
 .step{text-align:center;position:relative;padding:0 6px;display:flex;flex-direction:column;align-items:center}
@@ -394,6 +405,17 @@ dialog.lb .x{position:absolute;top:10px;right:10px;background:linear-gradient(13
   </div>
 </div>
 
+<section class="brands" aria-labelledby="brands-title">
+  <div class="wrap">
+    <p class="brands-title" id="brands-title">Brands I've worked with</p>
+    <ul class="logos">
+      <li class="logo-tile"><img src="assets/logo-elhamd.webp" width="206" height="131" alt="El Hamed Natural Collagen" loading="lazy" decoding="async"></li>
+      <li class="logo-tile"><img src="assets/logo-infratech.webp" width="328" height="240" alt="Infratech" loading="lazy" decoding="async"></li>
+      <li class="logo-tile"><img src="assets/logo-luna.webp" width="421" height="240" alt="Luna Store" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+</section>
+
 <section class="block" id="about">
   <div class="wrap about">
     <div>
@@ -424,7 +446,7 @@ dialog.lb .x{position:absolute;top:10px;right:10px;background:linear-gradient(13
 <section class="block" id="numbers" style="padding-top:0">
   <div class="wrap">
     <div class="numbers">
-      <span class="eyebrow">El Hamd Collagen · 74 ad sets</span>
+      <span class="eyebrow">El Hamed Collagen · 74 ad sets</span>
       <h2>Every pound spent came back more than nine times.</h2>
       <div class="stats">
         <div class="stat"><strong class="num"><span data-count="57538">57,538</span><sub>EGP</sub></strong><span>Total spent</span></div>
@@ -433,7 +455,7 @@ dialog.lb .x{position:absolute;top:10px;right:10px;background:linear-gradient(13
         <div class="stat"><strong class="num"><span data-count="978">978</span><sub>EGP</sub></strong><span>Average order value</span></div>
         <div class="stat"><strong class="num"><span data-count="3.94" data-dec="2">3.94</span><sub>%</sub></strong><span>Conversion rate</span></div>
       </div>
-      <p class="note">Source: Meta Ads Manager, El Hamd Collagen, 74 ad sets, Oct 2023 – Nov 2026. Results value = spend × average ROAS.</p>
+      <p class="note">Source: Meta Ads Manager, El Hamed Collagen, 74 ad sets, Oct 2023 – Nov 2026. Results value = spend × average ROAS.</p>
     </div>
   </div>
 </section>
@@ -447,15 +469,16 @@ dialog.lb .x{position:absolute;top:10px;right:10px;background:linear-gradient(13
 
     <p class="tab-hint" id="tab-hint"><svg class="hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 10.5V9a1.5 1.5 0 0 1 3 0v2"/><path d="M15 11a1.5 1.5 0 0 1 3 0v3a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.7-2.3L4 14.6a1.5 1.5 0 0 1 2.3-1.9L9 15"/></svg>Tap a client to see their results<span class="hint-count">3 clients</span></p>
     <div class="tabs hinting" role="tablist" aria-label="Clients">
-      <button class="tab" role="tab" id="t-hamd" aria-controls="p-hamd" aria-selected="true">El Hamd Collagen<small>E-commerce</small></button>
+      <button class="tab" role="tab" id="t-hamd" aria-controls="p-hamd" aria-selected="true">El Hamed Collagen<small>E-commerce</small></button>
       <button class="tab" role="tab" id="t-infra" aria-controls="p-infra" aria-selected="false">Infratech<small>Low-current systems</small></button>
       <button class="tab" role="tab" id="t-other" aria-controls="p-other" aria-selected="false">Other clients<small>Local businesses</small></button>
     </div>
 
     <div class="panel" role="tabpanel" id="p-hamd" aria-labelledby="t-hamd">
       <div class="client">
+        <div class="c-logo"><img src="assets/logo-elhamd.webp" width="206" height="131" alt="El Hamed Natural Collagen logo" loading="lazy" decoding="async"></div>
         <span class="c-tag">Client · E-commerce</span>
-        <h3>El Hamd Collagen</h3>
+        <h3>El Hamed Collagen</h3>
         <div class="chips"><span>WooCommerce</span><span>Meta Ads</span><span>GA4</span><span>Pixel tracking</span></div>
         <p class="desc">Natural collagen store on WooCommerce. Website purchase campaigns with lookalike, broad, catalog and retargeting ad sets, measured in Ads Manager, the store and Google Analytics 4.</p>
         <ul class="kv">
@@ -500,6 +523,7 @@ dialog.lb .x{position:absolute;top:10px;right:10px;background:linear-gradient(13
 
     <div class="panel" role="tabpanel" id="p-infra" aria-labelledby="t-infra" hidden>
       <div class="client">
+        <div class="c-logo"><img src="assets/logo-infratech.webp" width="328" height="240" alt="Infratech logo" loading="lazy" decoding="async"></div>
         <span class="c-tag">Client · Low-current systems</span>
         <h3>Infratech</h3>
         <div class="chips"><span>Messenger</span><span>WhatsApp</span><span>Awareness</span><span>Engagement</span></div>
@@ -568,7 +592,7 @@ dialog.lb .x{position:absolute;top:10px;right:10px;background:linear-gradient(13
           </div>
         </div>
         <button class="next-client" data-go="t-hamd">
-          <span><small>Next client</small>El Hamd Collagen</span>
+          <span><small>Next client</small>El Hamed Collagen</span>
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
       </div>
@@ -651,7 +675,7 @@ dialog.lb .x{position:absolute;top:10px;right:10px;background:linear-gradient(13
 
   // reveal on scroll, staggered within groups
   if(document.documentElement.classList.contains('anim')&&'IntersectionObserver' in window){
-    var groups=[['.head',''],['.about>div:first-child','from-l'],['.about>div:last-child','from-r'],['.skill','',.07],
+    var groups=[['.head',''],['.brands-title',''],['.logo-tile','pop',.1],['.about>div:first-child','from-l'],['.about>div:last-child','from-r'],['.skill','',.07],
       ['.numbers',''],['.stat','pop',.09],['.tabs',''],['.steps',''],['.step','',.12],
       ['.edu-card','',.12],['.contact',''],['.c-item','',.08]];
     var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.12});
